@@ -1,0 +1,6 @@
+{
+  "name": "DeviceScope — Smart Device Information Checker",
+  "description": "Automatic browser device diagnostics, user-consented geolocation with Google Maps preview, and private Firebase-backed diagnostic report history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

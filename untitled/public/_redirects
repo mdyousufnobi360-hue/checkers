@@ -1,0 +1,3 @@
+/api/telegram/status   /.netlify/functions/telegram-status   200
+/api/telegram/send     /.netlify/functions/telegram-send     200
+/*                     /index.html                           200
